@@ -2,14 +2,21 @@ Welcome to the MISW-4407-NoobPower wiki!
 
 ## Integrantes
 
-|   Nombre                         |   Correo                      |
-|----------------------------------|-------------------------------|
-| Sara Giselle Ramírez Pimiento    | sg.ramirez940@uniandes.edu.co |
-| Juan David Salguero              | j.salguero@uniandes.edu.co    |
-| Nicolás Rey                      | n.reyd@uniandes.edu.co        |
-| Shiomar Alberto Salazar Castillo | s.salazarc@uniandes.edu.co    |
+|   Nombre                         |   Correo                      | Rol en el Equipo |
+|----------------------------------|-------------------------------|------------------|
+| Sara Giselle Ramírez Pimiento    | sg.ramirez940@uniandes.edu.co | Desarrollador    |
+| Juan David Salguero              | j.salguero@uniandes.edu.co    | Desarrollador    |
+| Nicolás Rey                      | n.reyd@uniandes.edu.co        | Desarrollador    |
+| Shiomar Alberto Salazar Castillo | s.salazarc@uniandes.edu.co    | Desarrollador    |
 
 ## Flujo de Trabajo
+Se utilizara un Flujo de Trabajo de GitFlow modificado teniendo la rama principal main como centro de todo, y dos tipos de ramas secundarias:
+* ```feature``` para el desarrollo de funcionalidades.
+* ```hotfix``` para correcciones generales que no corresponden a ninguna historia en particular.
+
+### Diagrama de Flujo de Trabajo
+
+![FlujoTrabajo](https://github.com/shiomar-salazar/MISW-4407-NoobPower/assets/111320185/1f56865e-1d1c-4a52-b84a-fea907805ab6)
 
 
 ## Acuerdos del Equipo
