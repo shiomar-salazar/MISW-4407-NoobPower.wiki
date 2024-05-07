@@ -7,7 +7,7 @@ https://github.com/users/shiomar-salazar/projects/7/views/1
 ### Actividades por Integrantes:
 * **Sara Giselle Ramirez Pimiento**
   * Colision de Balas de Jugador con Enemigos (Completado)
-  * Dibujado y Movimiento de Fondo (En Progreso)
+  * Dibujado y Movimiento de Fondo (Completado)
 * **Nicolas Rey**
   * Disparo de Enemigos  (Completado)
   * Movimiento de Enemigos (Completado)
