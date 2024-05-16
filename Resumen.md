@@ -1,6 +1,14 @@
 # Resumen del Desarrollo del Proyecto - NoobPower
 
 ## Proceso de Desarrollo
+Para el proceso de desarrollo se realizaron 2 reuniones en donde se dividio el trabajo a desarrollar.
+Se crearon HU con las funcionalidades y se repartieron considerando las dependencias y la arquitecutura general del proyecto.
+
+Durante la segunda semana del proyecto se incluyo la funcionalidad de Escenas y las correcciones resultantes de la retroalimentacion recibida por el Profesor `Italo` de la primera entrega.
+A su vez en la segunda semana se repartieron mas tareas para terminar las caracteristicas obligatorias del proyecto.
+
+Durante la tercera semana se terminaron las implementacion y se comenzo con el proceso de documentacion y generacion de entregable del proyecto.
+
 
 ## Evolucion Semanal
 ### Semana 1
