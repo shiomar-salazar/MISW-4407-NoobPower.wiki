@@ -1,5 +1,9 @@
 # Análisis arquitectónico
 
+## Patrones Utilizados:
+1. ECS.
+2. Service Locator.
+
 ## Componentes
 ### C_Animation:
 
