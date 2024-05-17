@@ -5,7 +5,7 @@ Proyecto Final MISW4407 Grupo Noob Power
 * [Resumen](Resumen)
 * [Analisis Arquitectonico](Arquitectura)
 * [Reflexion Grupal](reflexion_grupal)
-* Reflexiones Individaules:
+* Reflexiones Individuales:
   * [Shiomar Salazar](reflexion_Shiomar)
   * [Sara Ramírez](reflexion_Shiomar)
   * [Nicolás Rey](reflexion_Nicolas)
