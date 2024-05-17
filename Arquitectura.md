@@ -4,7 +4,8 @@
 1. ECS.
 2. Service Locator.
 
-## Componentes
+## Componentes:
+
 ### C_Animation:
 
 Este componente se encarga de los aspectos de Animacion de las entidades, tiene el numero de frames, el frame de inicio y el frame de finalizacion, asi como su framerate.
@@ -35,13 +36,28 @@ Este componente es usado por la mayoria de los systemas como se puede ver en la 
 
 ### C_Tag_Player_Bullet:
 
+### C_Tag_
+
+### C_Tag_Enemy:
+
+### C_Tag_Explosion:
+
+### C_Tag_Player:
+
+### C_Tag_Star:
+
 ### C_Blinking:
 
+### C_Reload:
 
-## Entidades:
+### C_Score:
 
+### C_transform:
+
+### C_Velocity:
 
 ## Sistemas:
+
 ### System_Animation:
 
 ### System_Rendering:
@@ -60,12 +76,28 @@ Este componente es usado por la mayoria de los systemas como se puede ver en la 
 
 ### System_Moving_Text:
 
+### System_Collision_Enemy_Bullet:
+
+### System_Collision_Player_Bullet:
+
+### System_Block_Movement:
+
+### System_Enemy_Fire:
+
+### System_Explosion_Kill:
+
+### System_Player_Limits:
+
+### System_Score:
+
+### System_Starfield:
 
 ## Escenas:
 ### Play_Scene:
 
-### Menu_Scene
+### Menu_Scene:
 
+### Start_Scene:
 
 ## Servicios:
 ### Image Service:
