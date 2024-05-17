@@ -80,6 +80,13 @@ Este componente no tiene elements asociados y sirve unicamente como etiqueta.
 ![image](https://github.com/shiomar-salazar/MISW-4407-NoobPower/assets/111320185/8a44c75f-06b2-4b03-a1c1-bdd673d7a587)
 
 ### C_Input_Command:
+Este componente contiene los datos necesarios para poder ejecutar los comandos de teclado que realiza el usuario.
+
+Este componente tiene un enum para comprobar el estado de la tecla o boton. Ademas posee un campo para identificar la tecla o boton y un nombre del input para asociarlo mas facilmente.
+
+Este componente es usado por el `System_Input` y se crean tres entidades con este componente que corresponden a las tres acciones del usuario.
+
+![image](https://github.com/shiomar-salazar/MISW-4407-NoobPower/assets/111320185/9f462113-6513-43a1-b45d-30b94b9a7f69)
 
 ### C_Blinking:
 
@@ -87,7 +94,7 @@ Este componente no tiene elements asociados y sirve unicamente como etiqueta.
 
 ### C_Score:
 
-### C_transform:
+### C_Transform:
 
 ### C_Velocity:
 
