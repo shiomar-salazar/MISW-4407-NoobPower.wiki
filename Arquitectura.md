@@ -25,9 +25,9 @@ Este componente tiene tres Metodos de Clase que ayudan:
 - A obtener el area relativa (Para poder hacer calculos de colisiones)
   - `get_area_relative`
 
-Este componente es usado e
+Este componente es usado por la mayoria de los systemas como se puede ver en la grafica de abajo.
 
-
+![image](https://github.com/shiomar-salazar/MISW-4407-NoobPower/assets/111320185/518f48a3-74d3-4f8a-855a-b793164bfd5a)
 
 ### C_Tag_Enemy:
 
