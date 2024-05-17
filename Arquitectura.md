@@ -63,19 +63,21 @@ Este componente tiene la intencion de poder identificar a las entidades estrella
 
 Este componente no tiene elements asociados y sirve unicamente como etiqueta.
 
-
+![image](https://github.com/shiomar-salazar/MISW-4407-NoobPower/assets/111320185/32ceff52-e998-427e-bfc5-9cd248109383)
 
 ### C_Tag_Bullet:
 Este componente tiene la intencion de poder identificar a las entidades de Balas sin importar el origen de estas.
 
 Este componente no tiene elements asociados y sirve unicamente como etiqueta.
 
+![image](https://github.com/shiomar-salazar/MISW-4407-NoobPower/assets/111320185/9502d1e4-875c-434b-b992-70008e3e985e)
 
 ### C_Tag_Enemy_Bullet:
 Este componente tiene la intencion de poder identificar a las entidades de Balas disparadas por los enemigos.
 
 Este componente no tiene elements asociados y sirve unicamente como etiqueta.
 
+![image](https://github.com/shiomar-salazar/MISW-4407-NoobPower/assets/111320185/8a44c75f-06b2-4b03-a1c1-bdd673d7a587)
 
 ### C_Input_Command:
 
