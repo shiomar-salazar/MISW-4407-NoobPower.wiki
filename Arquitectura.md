@@ -31,20 +31,47 @@ Este componente es usado por la mayoria de los systemas como se puede ver en la 
 ![image](https://github.com/shiomar-salazar/MISW-4407-NoobPower/assets/111320185/518f48a3-74d3-4f8a-855a-b793164bfd5a)
 
 ### C_Tag_Enemy:
+Este componente tiene la intencion de poder identificar a las entidades enemigas.
 
-### C_Input_Command:
+Este componente no tiene elements asociados y sirve unicamente como etiqueta.
+
+![image](https://github.com/shiomar-salazar/MISW-4407-NoobPower/assets/111320185/6675ff8a-588a-4ff5-9489-57e61d071f55)
 
 ### C_Tag_Player_Bullet:
+Este componente tiene la intencion de poder identificar a las entidades de balas de enemigos.
 
-### C_Tag_
-
-### C_Tag_Enemy:
+Este componente no tiene elements asociados y sirve unicamente como etiqueta.
 
 ### C_Tag_Explosion:
+Este componente tiene la intencion de poder identificar a las entidades del tipo explosion.
+
+Este componente no tiene elements asociados y sirve unicamente como etiqueta.
+
 
 ### C_Tag_Player:
+Este componente tiene la intencion de poder identificar a las entidades jugador.
+
+Este componente no tiene elements asociados y sirve unicamente como etiqueta.
+
 
 ### C_Tag_Star:
+Este componente tiene la intencion de poder identificar a las entidades estrellas usadas en el fondo.
+
+Este componente no tiene elements asociados y sirve unicamente como etiqueta.
+
+### C_Tag_Bullet:
+Este componente tiene la intencion de poder identificar a las entidades de Balas sin importar el origen de estas.
+
+Este componente no tiene elements asociados y sirve unicamente como etiqueta.
+
+
+### C_Tag_Enemy_Bullet:
+Este componente tiene la intencion de poder identificar a las entidades de Balas disparadas por los enemigos.
+
+Este componente no tiene elements asociados y sirve unicamente como etiqueta.
+
+
+### C_Input_Command:
 
 ### C_Blinking:
 
