@@ -7,7 +7,27 @@
 ## Componentes
 ### C_Animation:
 
+Este componente se encarga de los aspectos de Animacion de las entidades, tiene el numero de frames, el frame de inicio y el frame de finalizacion, asi como su framerate.
+
+Las entidades que tienen este componente son iterados en el `System Animation` y `System_Explosion_Kill` para lograr se vea la animacion.
+
+![image](https://github.com/shiomar-salazar/MISW-4407-NoobPower/assets/111320185/10977f6e-0922-47d4-a131-addf262d86d5)
+
 ### C_Surface:
+
+Este componente agrupa los elementos de Color y Tamaño que corresponden a una Superficie de Pygame.
+
+Este componente tiene tres Metodos de Clase que ayudan:
+- A crear Superficies a partir de otras superficies (para las animaciones).
+  - `from_surface`
+- A crear Superficies a partir de Textos (para poder desplegar textos estaticos).
+  - `from_text`
+- A obtener el area relativa (Para poder hacer calculos de colisiones)
+  - `get_area_relative`
+
+Este componente es usado e
+
+
 
 ### C_Tag_Enemy:
 
