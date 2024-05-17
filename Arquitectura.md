@@ -42,22 +42,28 @@ Este componente tiene la intencion de poder identificar a las entidades de balas
 
 Este componente no tiene elements asociados y sirve unicamente como etiqueta.
 
+![image](https://github.com/shiomar-salazar/MISW-4407-NoobPower/assets/111320185/704ffc71-2c67-49db-9231-56c0961e2301)
+
 ### C_Tag_Explosion:
 Este componente tiene la intencion de poder identificar a las entidades del tipo explosion.
 
 Este componente no tiene elements asociados y sirve unicamente como etiqueta.
 
+![image](https://github.com/shiomar-salazar/MISW-4407-NoobPower/assets/111320185/dc773643-5ac7-454e-a5aa-142184320570)
 
 ### C_Tag_Player:
 Este componente tiene la intencion de poder identificar a las entidades jugador.
 
 Este componente no tiene elements asociados y sirve unicamente como etiqueta.
 
+![image](https://github.com/shiomar-salazar/MISW-4407-NoobPower/assets/111320185/7bbcf345-5e1f-4098-aa71-586c5676a7de)
 
 ### C_Tag_Star:
 Este componente tiene la intencion de poder identificar a las entidades estrellas usadas en el fondo.
 
 Este componente no tiene elements asociados y sirve unicamente como etiqueta.
+
+
 
 ### C_Tag_Bullet:
 Este componente tiene la intencion de poder identificar a las entidades de Balas sin importar el origen de estas.
