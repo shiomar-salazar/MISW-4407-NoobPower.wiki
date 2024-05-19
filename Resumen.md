@@ -30,6 +30,7 @@ Durante la tercera semana se terminaron las implementacion y se comenzo con el p
 | Escena de Menu Inicial                    | Shiomar Salazar |
 | Correccion de Disparo Jugador             | Shiomar Salazar |
 | Escena de Game Ready                      | Sara Ramirez    |
+| Correcciones estellas de fondo            | Sara Ramirez    |
 | Pausar juego                              | Juan Salguero   |
 | Colision de Balas de Enemigo con Jugador  | Nicolas Rey     |
 
