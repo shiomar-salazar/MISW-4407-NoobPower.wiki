@@ -40,4 +40,4 @@ Durante la tercera semana se terminaron las implementacion y se comenzo con el p
 | Escena de Gameover                        | Nicolas Rey     |
 | Contador de Nivel y reinicio de Nivel     | Juan Salguero   |
 | Mostrar puntaje                           | Sara Ramirez    |
-| Vidas del Jugador                         | Shiomar Salazar |
+| Vidas del Jugador                         | Juan Salguero   |
