@@ -112,7 +112,6 @@ Este componente es usado por la mayoria de los systemas como se puede ver en la 
 
 ### C_Reload:
 
-### C_Score:
 
 ## Sistemas:
 
@@ -145,8 +144,6 @@ Este componente es usado por la mayoria de los systemas como se puede ver en la 
 ### System_Explosion_Kill:
 
 ### System_Player_Limits:
-
-### System_Score:
 
 ### System_Starfield:
 
