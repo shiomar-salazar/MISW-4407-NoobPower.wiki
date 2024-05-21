@@ -117,36 +117,52 @@ Este componente se encarga del tiempo de recarga entre los disparos de los enemi
 ## Sistemas:
 
 ### System_Animation:
+Controla la animación de los sprites (naves, balas, explosiones), cambiando los cuadros de animación según el tiempo transcurrido.
 
 ### System_Rendering:
+Hace blit de los componentes en pantalla con el fin de mostrarlos
 
 ### System_Input:
+Cambia la fase de los inputs dependiendo de si se esta oprimiendo o soltando una tecla con el fin de disparar eventos dentro del juego
 
 ### System_Screen_Bullet:
+Se encarga de eliminar la bala cuando esta llega al limite de la pantalla
 
 ### System_Player_Bullet_Align:
+Alinea las balas disparadas por el jugador para que salgan desde la posición actual de la nave del jugador.
 
 ### System_Movement: 
+Se encarga de manejar el movimiento de las entidades que deben presentar cambios de posiciones y velocidades en pantalla
 
 ### System_Blinking_Text:
+Hace parpadear el texto en la pantalla alternando su visibilidad a intervalos regulares.
 
 ### System_Bullet_Shoot:
+Mueve las balas disparadas por el jugador y los enemigos a lo largo de la pantalla basándose en su velocidad y dirección.
 
 ### System_Moving_Text:
+Se encarga del texto que presenta movimiento 
 
 ### System_Collision_Enemy_Bullet:
+Detecta colisiones entre las balas del jugador y los enemigos, eliminando ambos cuando colisionan.
 
 ### System_Collision_Player_Bullet:
+Se encarga de manejar las colisiones entre balas enemigas y el jugador, lleva al jugador a su posición inicial y muestra un texto de ready en pantalla para indicar que se murió y se esta usando una nueva vida
 
 ### System_Block_Movement:
+Controla el movimiento en bloque de los enemigos, moviéndolos en formación a lo largo de la pantalla.
 
 ### System_Enemy_Fire:
+Gestiona el disparo de balas por parte de los enemigos, creando nuevas balas en la posición de los enemigos.
 
 ### System_Explosion_Kill:
+Maneja las explosiones de los enemigos y del jugador, eliminando las entidades que deben explotar.
 
 ### System_Player_Limits:
+Se encarga de gestionar los limites del jugador, es decir, que este no pueda salir de los limites de la pantalla
 
 ### System_Starfield:
+Se encarga de generar y mover las estrellas de fondo en la pantalla
 
 ## Escenas:
 ### Play_Scene:
