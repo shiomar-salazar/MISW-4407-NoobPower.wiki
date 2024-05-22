@@ -29,4 +29,8 @@ Yo trabaje en los Componentes y Sistemas necesarios para las siguientes funciona
 - Aportar en la documentacion a medida que se desarrolla el software.
 
 ## Aprendizajes:
-- 
+Durante este ciclo aprendi muchas cosas importantes del mundo de los videojuegos, ente las que puedo mencionar:
+- El esquema de Orientacion a Datos, ECS me ayudo a entender una nueva forma de programacion y ver como las entidades se conectan con los sistemas.
+- Que muchas veces los trucos (las ilusiones) a la hora de los videojuegos son fundamentales.
+  - Por ejemplo para hacer que jugador muriera en lugar de Eliminar la entidad se hizo "Invisible" e "Inmortal" y reiniciarlo a la posicion inicial.
+- Que el Game Feel
