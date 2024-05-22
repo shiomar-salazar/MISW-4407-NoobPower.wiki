@@ -8,6 +8,7 @@ Yo trabaje en los Componentes y Sistemas necesarios para las siguientes funciona
 - Escena de Menu Inicial.
 - Contador de Nivel y reinicio de Nivel.
 - Vidas del Jugador.
+  - Incluyendo parte de la logica para la deteccion de vidas del jugador. 
 - Implemente las funcionales extras de pantalla de debug y God Mode.
 
 ## ¿Qué salió bien?
