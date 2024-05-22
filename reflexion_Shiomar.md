@@ -4,6 +4,7 @@
 Yo trabaje en los Componentes y Sistemas necesarios para las siguientes funcionalidades:
 - Creacion de Enemigos.
 - Creacion de Disparo de Jugador.
+- Contador de Nivel y reinicio de Nivel.
 - Implementacion de Escenas.
 - Escena de Menu Inicial
 - Vidas del Jugador (En conjunto con Juan Salguero).
