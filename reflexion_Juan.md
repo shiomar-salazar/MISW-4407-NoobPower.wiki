@@ -17,6 +17,9 @@ Me encargue de hacer al jugador y todos su sistema de movimiento con sus respect
 ### Componentes en los que participé
 1. c_input_command
 
+### Fabrica
+1. create_input_player()
+2. create_player()
 
 ## Dificultades y aprendizajes
 Para mi fue complejo trabajar en este proyecto no porque no quisiera o no entendiera sino porque a lo largo de la clase tuve varios problemas personales, especialmente de salud que no me permitieron aportar como me hubiera gustado. Sin embargo, en lo que estuvo bajo mi control pude tener un rol de apoyo en el grupo y colabore con las implementaciones iniciales, en revisión de las funcionalidades de mis compañeros y en documentar el trabajo al tiempo que entendía lo que ellos hacían para poder implementar algunas funcionalidades más adelante en el proyecto. 
