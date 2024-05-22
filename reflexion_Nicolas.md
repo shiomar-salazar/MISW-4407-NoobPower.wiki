@@ -27,3 +27,4 @@
 - Una nuevo estilo de arquitectura orientado a datos como lo es ECS.
 - Que más que aprender a utilizar un motor o herramienta en específico, es mejor entender cómo funcionan internamente.
 - No solo se hacen videojuegos en motores gráficos, sino que se pueden igual hacer usando un framework como PyGame.
+- En los videojuegos no es recomendable ni necesario hacer todo como en la vida real, sino usar trucos para hacer que algo parezca ser, más no que sea.
