@@ -18,6 +18,23 @@ Se utilizara un Flujo de Trabajo de GitFlow modificado teniendo la rama principa
 
 ![FlujoTrabajo](https://github.com/shiomar-salazar/MISW-4407-NoobPower/assets/111320185/1f56865e-1d1c-4a52-b84a-fea907805ab6)
 
+## Contorles del Juego
+- `Flechas direcionales`: Para mover al Jugador de Izquierda a Derecha.
+- `Tecla Z`: Boton de Funcion:
+  - Para Iniciar el Juego.
+  - Para disparar proyectil.
+- `Tecla G`: Para funcionalidad Extra, God Mode.
+  - En este modo sale un texto en verde anunciando el modo.
+  - La balas de los enemigo no hacen daño al jugador.
+- `Barra Espaciadora`: Vista de Debug:
+  - Se activa la vista de debug de rectangulos.
+  - Se muestra los puntos de origen de las entidades dibujadas y sus superficies.
+  - No se muestra texto, por exceso de informacion que lo hace ilegible.
+  - Se utilizo para debiggear las animaciones de las explociones.
+
+## Enlace al Juego Publicado
+[itch.io](https://krimyr.itch.io/invaders-noob-power)
+
 
 ## Acuerdos del Equipo
 
