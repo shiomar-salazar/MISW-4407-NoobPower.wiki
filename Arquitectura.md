@@ -184,12 +184,12 @@ Controla el movimiento en bloque de los enemigos, moviéndolos en formación a l
 ### System_Enemy_Fire:
 Gestiona el disparo de balas por parte de los enemigos, creando nuevas balas en la posición de los enemigos y limitando al cantidad de disparos que pueden haber al tiempo
 <br>
-**Componentes usados: **CTagEnemyBullet, CTransform, CSurface, CReload, CTagEnemy
+**Componentes usados:** CTagEnemyBullet, CTransform, CSurface, CReload, CTagEnemy
 
 ### System_Explosion_Kill:
 Maneja las explosiones de los enemigos y del jugador generando la animación cada vez que se llama a este sistema.
 <br>
-**Componentes usados: **CAnimation, CTagExplosion
+**Componentes usados:** CAnimation, CTagExplosion
 
 ### System_Player_Limits:
 Se encarga de gestionar los limites del jugador, es decir, que este no pueda salir de los limites de la pantalla.
