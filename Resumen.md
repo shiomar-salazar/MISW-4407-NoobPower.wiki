@@ -38,6 +38,6 @@ Durante la tercera semana se terminaron las implementacion y se comenzo con el p
 | Actividad                                 | Responsable     |
 |-------------------------------------------|-----------------|
 | Escena de Gameover                        | Nicolas Rey     |
-| Contador de Nivel y reinicio de Nivel     | Juan Salguero   |
+| Contador de Nivel y reinicio de Nivel     | Shiomar Salazar |
 | Mostrar puntaje                           | Sara Ramirez    |
-| Vidas del Jugador                         | Juan Salguero y Shiomar Salazar  |
+| Vidas del Jugador                         | Juan Salguero y Shiomar Salazar |
