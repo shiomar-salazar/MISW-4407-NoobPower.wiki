@@ -1,0 +1,5 @@
+En cuanto a mi participación en el proyecto, mis rol no fue principal, hice varios sistemas y colaboraciones más que todo en las fases iniciales y documentales del proyecto. 
+
+Me encargue de hacer al jugador y todos su sistema de movimiento con sus respectivos limites dentro de la pantalla, además también me encargue de generar la pantalla de pausa con su respectivo input y texto asociado y colabore en la funcionalidad de revivir una vez ha sido impactado por una bala. Por otro lado, me encargue de una buena parte de la documentación, descripción de sistemas, escenas y servicios.
+
+Para mi fue complejo trabajar en este proyecto no porque no quisiera o no entendiera sino porque a lo largo de la clase tuve varios problemas personales y especialmente de salud que no me permitieron aportar como me hubiera gustado.
