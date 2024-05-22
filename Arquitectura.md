@@ -196,23 +196,30 @@ Se encarga de generar y mover las estrellas de fondo en la pantalla. Este sistem
 <br>
 **Componentes usados:** CSurface, CTransform, CTagStar
 
-### system_rendering_debug_rects
+### System_rendering_debug_rects
 Con la barra espaciadora se activa un modo de cajas para poder visualizar ciertos elementos desde otra perspectiva
 <br>
 **Componentes usados:** CTransform, CSurface
 
 ## Escenas:
 ### Play_Scene:
+Esta escena es dedicada a todo lo relacionado con el juego como tal, aquí se manejan funciones que tienen que ver con la creación de sprites de enemigos y jugadores, manejo de eventos de input relacionados con el movimiento, disparo del jugador y pausa.
 
 ### Menu_Scene:
+Esta escena esta dedicada a todo lo relacionado con la introducción al juego y el menu inicial, es decir, aquí se muestran elementos como el titulo del juego y se indica el comando para empezar a jugar. 
 
 ### Start_Scene:
+Esta escena es dedicada a la transición entre la pantalla de menú y el inicio del juego, aquí se indica que el juego va a empezar. 
 
 ## Servicios:
 ### Image Service:
+Se encarga de cargar a memoria las imágenes necesarias para el juego en una estructura de datos. de esta forma no se deberá cargar una imagen cada vez que esta deba ser usada. 
 
 ### Sound Service:
+Se encarga de cargar y hacer sonar los sonidos necesarios para diferentes elementos del juego.
 
 ### Cfg Service:
+Se encarga de cargar todos los archivos de configuración necesarios para el correcto funcionamiento del juego, de forma que no hay que cargarlos cada vez que se necesite algún elemento de un archivo de configuración
 
 ### Fonts Service
+Se encarga de cargar las diferentes fuentes usadas para los textos del juego, de esta forma al crear un texto no se debe cargar la fuente sino solo se hará el llamado a la estructura que lo almacena
