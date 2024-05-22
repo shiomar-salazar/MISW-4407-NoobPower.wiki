@@ -6,10 +6,11 @@ Yo trabaje en los Componentes y Sistemas necesarios para las siguientes funciona
 - Creacion de Disparo de Jugador.
 - Implementacion y Migracion a Escenas.
 - Escena de Menu Inicial.
-- Contador de Nivel y reinicio de Nivel.
+- Contador de Nivel y reinicio de Nivel al acabarse los enemigos.
 - Vidas del Jugador.
   - Incluyendo parte de la logica para la deteccion de vidas del jugador. 
 - Implemente las funcionales extras de pantalla de debug y God Mode.
+- Ademas Documente todos loS elementos que pude, dado problemas de tiempo en PlantUML.
 
 ## ¿Qué salió bien?
 - Las primeras actividades (que eran mas genericas) salieron con mucha fluides.
