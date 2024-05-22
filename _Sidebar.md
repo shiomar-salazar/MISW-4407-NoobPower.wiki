@@ -7,7 +7,7 @@ Proyecto Final MISW4407 Grupo Noob Power
 * [Reflexion Grupal](reflexion_grupal)
 * Reflexiones Individuales:
   * [Shiomar Salazar](reflexion_Shiomar)
-  * [Sara Ramírez](reflexion_Shiomar)
+  * [Sara Ramírez](reflexion_Sara)
   * [Nicolás Rey](reflexion_Nicolas)
   * [Juan Salguero](reflexion_Juan)
 ## Videos
