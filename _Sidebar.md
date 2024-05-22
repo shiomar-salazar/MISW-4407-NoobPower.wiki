@@ -9,6 +9,6 @@ Proyecto Final MISW4407 Grupo Noob Power
   * [Shiomar Salazar](reflexion_Shiomar)
   * [Sara Ramírez](reflexion_Sara)
   * [Nicolás Rey](reflexion_Nicolas)
-  * [Juan Salguero](reflexion_Juan)
+  * [Juan Salguero](Reflexion-Juan-David-Salguero-Medina)
 ## Videos
 * [Video de Entrega](Video)
