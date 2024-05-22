@@ -202,9 +202,16 @@ Se encarga de generar y mover las estrellas de fondo en la pantalla. Este sistem
 **Componentes usados:** CSurface, CTransform, CTagStar
 
 ### System_rendering_debug_rects
-Con la barra espaciadora se activa un modo de cajas para poder visualizar ciertos elementos desde otra perspectiva
+Con la barra espaciadora se activa un modo de cajas para poder visualizar ciertos elementos desde otra perspectiva.
+Se dibugan los limites de la superficie y el punto de anclaje de las mismas, esta vista es similar a la vista en clase, pero se omite los textos de debug por ser mucho y entorpecer la lectura.
+Se utilizo mas que nada para el depurado de animaciones de explosiones.
 <br>
 **Componentes usados:** CTransform, CSurface
+
+### System_toggle_god_mode:
+Con la tecla `G` se activa el poder espacila God Mode, que nos permite ser intocable para las bala enemigas, esta funcionalidad extra sirve tanto para el jugador como para el desarrollador que tiene q probar el juego.
+<br>
+**Componentes usados:** CSurface, CTransform, CTagPlayer
 
 ## Escenas:
 ### Play_Scene:
