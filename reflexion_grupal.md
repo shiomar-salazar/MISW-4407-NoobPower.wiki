@@ -11,3 +11,4 @@
 - Mejor planeacion.
 - Implementacion de Escenas desde el Inicio.
 - Mejor diseño Grupal previo al inicio del desarrolo.
+- Hacer la documentación a medida que se va avanzando con el desarrollo del producto.
