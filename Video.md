@@ -5,9 +5,8 @@
 
 ## Video de la Presentacion
 
-https://uniandes-edu-co.zoom.us/rec/share/jgS4iRQyC71XbBLzdztMjIKrHFr0cl74-gm55MjrPWbuu4P3eowczP9UziKfG78J.4fzl3yW4bL0c7cv1
-
-Código de acceso: XE3C=NiR
+https://uniandes-edu-co.zoom.us/rec/share/0hWgKG0bJ-qwpK1zF6eZ0vpyqS0mRWIui5wElvQwFux9PsY0PKMU5AsP_CHGUdw2.I-XqBecwHOsiVXli
+Código de acceso:   cdJx1F@=
 
 
 ### PPT de la presentacion final
