@@ -27,11 +27,16 @@ Este componente no tiene elements asociados y sirve unicamente como etiqueta.
 ![image](https://github.com/shiomar-salazar/MISW-4407-NoobPower/assets/111320185/dc773643-5ac7-454e-a5aa-142184320570)
 
 ### C_Tag_Player:
+> Seria conveniente convertir esto a un componente normal, pero por restricciones de tiempo queda como pendiente.
+
 Este componente tiene la intencion de poder identificar a las entidades jugador.
 
-Este componente no tiene elements asociados y sirve unicamente como etiqueta.
+Este componente tiene los siguiente elementos asociodos:
+- `_invencible` un booleano que ayuda a establecer invencibilidad despues de que el jugador sea destruido.
+- `actual_time` un flotante que ayuda a que determinar cuanto tiempo estamos en modo invencibles despues de recibir un ataque del enemigo.
+- `_godMode` un booleano que sirve para la funcionalidad extra de Modo Dios Invencible con la tecla `G`.
 
-![image](https://github.com/shiomar-salazar/MISW-4407-NoobPower/assets/111320185/7bbcf345-5e1f-4098-aa71-586c5676a7de)
+![image](https://github.com/shiomar-salazar/MISW-4407-NoobPower/assets/111320185/1b384b1f-7bcb-4f1c-9bb6-91aa4893b56c)
 
 ### C_Tag_Star:
 Este componente tiene la intencion de poder identificar a las entidades estrellas usadas en el fondo.
